@@ -1,0 +1,517 @@
+        *{
+            text-decoration: none;
+            font-family: roboto;
+        }
+        .logo-contain a
+        {
+            font-family: Roboto;
+            color: white;
+            font-size: 18px;
+        }
+        .nav-bar
+        {
+            background-color: #5065cc;
+             padding: 12px 20px;
+             
+        } 
+        .div-nav
+        {
+            display: flex;
+            justify-content:space-between;
+            align-items:center ;
+        }
+         .li-nav
+        {
+            list-style: none;
+            
+            display: inline-block;
+        }
+        li a
+        {
+             font-family: Roboto;
+            color: rgb(255, 255, 255);
+            margin-left: 20px;
+        }
+        li button
+        {
+            margin-left: 20px;
+        }
+        .logo-contain{
+            display: flex;
+            align-items: center;
+        }
+        .lightning-icon
+        {
+            width: 42px;
+            height: 42px;
+        }
+        .signup-button {
+  background-color: white;
+  color: #0055ff; 
+  border: none;
+  padding: 8px 10px;
+  border-radius: 5px; 
+  cursor: pointer;
+  font-weight: 700;
+}
+main
+{
+
+}
+
+.login-button {
+  background-color: white;
+  color: #0055ff; 
+  border: 1px solid white;
+  padding: 8px 15px;
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero-section
+{
+    background-image:url(../images/bg-image.jpg);
+    background-size:cover;
+    min-height: 100vh;
+    background-position: center center ;
+    background-repeat: no-repeat;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-section::before
+{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index:1;
+}
+
+.hero-content {
+    z-index: 2; /* Ensures content is above the overlay */
+    position: relative; /* Ensures z-index works */
+    max-width: 800px; /* Limit width for readability */
+    padding: 20px;
+    margin: 0 auto; 
+}
+
+.hero-content h2
+{
+    z-index: 2;
+    font-size: 3em;
+    margin-bottom: 20px;
+    font-family: 'Roboto',sans-serif;
+    line-height: 1.2;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p
+{
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    font-family: 'Roboto',sans-serif;
+    line-height: 1.5;
+    color:white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.hero-buttons button
+{
+    font-family: 'Roboto',sans-serif;
+    font-size: 1.1em;
+    padding: 12px 25px;
+    border-radius:5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,color 0.3s ease;
+    margin: 0 10px;
+}
+
+.primary-cta
+{
+    background-color: #007bff;
+    color: white;
+    border:2px solid #007bff ;
+}
+
+.primary-cta:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.secondary-cta {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.secondary-cta:hover {
+    background-color: white;
+    color: #007bff; 
+}
+
+.how-it-works-section {
+  padding: 60px 20px; /* Adds space above and below the section */
+  background-color: #f9f9f9; /* A very light gray background to separate it */
+  text-align: center;
+}
+
+.how-it-works-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 40px auto; /* Centers the subtitle */
+}
+
+/* This is the flexbox container for our 3 steps */
+.steps-container {
+  display: flex;
+  justify-content: space-between; /* Spaces the cards out evenly */
+  gap: 30px; /* Adds a gap between the cards */
+}
+
+/* This is the style for each individual step card */
+.step-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  flex-basis: 31%; /* Divides the space into roughly 3 columns */
+}
+
+.step-icon {
+  width: 60px; /* Adjust the size of your icon */
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.step-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* =================================== */
+/* SERVICES SECTION STYLES         */
+/* =================================== */
+
+.services-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9; /* Light gray background */
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* This is the Flexbox container for the grid */
+.services-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Allows cards to go to the next line on smaller screens */
+  gap: 30px; /* The space between the cards */
+}
+
+/* The style for each individual service card */
+.service-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  flex-basis: 350px; /* Each card will try to be 350px wide */
+  text-align: center;
+}
+
+/* THIS IS THE IMPORTANT PART FOR YOUR ICON */
+.service-card i {
+  font-size: 48px; /* Makes the icon large enough to see */
+  color: #5878b8;  /* Sets the icon color to your brand's blue */
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Why Choose us section -> */
+
+
+.section-title-container {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px; /* Adds space between the title and the image section */
+}
+
+.section-title-container h2 {
+  font-size: 32px;
+}
+
+.Why-Choose-us{
+  /* This is the key part for the background */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/electrician-person.png');
+
+  background-size: cover; /* Makes the image cover the whole area */
+  background-position:top center; /* Centers the image */
+  /* background-attachment: fixed; Creates a cool "parallax" scrolling effect */
+  
+  /* Styling for the section itself */
+  padding: 200px 20px;
+  text-align: center;
+  color: white; /* Make all text inside this section white */
+
+  min-height: 100vh;
+   display: flex;
+  flex-direction: column; /* Stacks the text content vertically */
+  justify-content: center; /* Centers vertically */
+  align-items: center; /* Centers horizontally */
+}
+
+/* This styles the container for the text */
+.content{
+  max-width: 800px; /* Constrain the width of the text so it's easy to read */
+  margin: 0 auto;   /* Center the text container */
+}
+
+.content h3 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  margin-top: 50px;
+  font-size: 22px;
+  line-height: 2;
+}
+
+/* Style the list to be left-aligned within the centered container */
+.content ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    display: inline-block; /* Allows the list to be centered */
+    text-align: left; /* Aligns the text within the list to the left */
+}
+
+.content li {
+    margin-bottom: 10px;
+    font-size: 20px;
+    display: flex;         /* 1. Turns the list item into a flex container */
+  align-items: center;   /* 2. Perfectly centers the icon and text vertically */
+  margin-bottom: 15px;
+    /* line-height: ; */
+}
+.content li i
+{
+  margin-right: 10px;
+}
+
+/* .Why-Choose-us
+{
+  padding: 60px 20px;
+  background-color:#f9f9f9;;
+}
+
+.Why-Choose-us h2
+{
+ font-size: 32px;
+ text-align: center;
+  margin-bottom: 40px;
+}
+
+.two-column-layout
+{
+  
+  display: flex;
+  gap: 50px;
+
+}
+.image-column
+{
+  flex-basis:50%;
+  background-color: antiquewhite;
+}
+.elecimg 
+{
+width: 100%;
+height: 650px;
+object-fit: cover;
+border-radius: 8px;
+}
+.text-column
+{
+  flex-basis:50%;
+}
+
+.text-column h3 {
+  font-size: 34px;
+  line-height: 1.3;
+  font-weight: 700; 
+  color: #333; 
+  margin-bottom: 15px;
+ 
+}
+
+/* Style for the main paragraph */
+.text-column p {
+  font-size: 16px; 
+  line-height: 1.7;
+  color: #555; 
+  margin-bottom: 20px;
+}
+
+/* Style for the list of benefits */
+.text-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.text-column li {
+  display: flex;        /* Aligns the icon and text side-by-side */
+  align-items: center;  /* Vertically centers them */
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 20px; /* Adds more space between each list item */
+}
+.text-column li i {
+  font-size: 28px;          /* Makes the icon bigger */
+  color: #5878b8;          /* Your brand's blue color */
+  margin-right: 15px;       /* Adds space between the icon and the text */
+} 
+
+footer
+{
+  margin: 0;
+  padding:0;
+  background-color:#343434;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+
+}
+
+.footer-container
+{
+display: flex;
+width: 1140px;
+margin: auto;
+justify-content: center;
+align-items: flex-start;
+gap: 100px;
+}
+.bottom-line
+{
+  background-color:  #2247fe;
+}
+.bottom-line p
+{
+ text-align: center;
+}
+h3
+{
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.footer-content
+{
+  width: 190px; 
+  /* margin:auto; */
+  padding: 7px;
+  text-align: left;
+}
+/* .footer-content ul 
+{
+  text-align: center;
+} */
+.list
+{
+  padding: 0;
+}
+.list li 
+{
+  width: auto;
+  text-align: center;
+  list-style: none;
+  padding: 10px;
+  position: relative;
+}
+/* Prepare the link to be a positioning container */
+.list li a {
+  position: relative;
+  color: white;
+}
+
+/* Create the underline on the link itself */
+.list li a::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #2247fe;
+  bottom: -5px; /* Positions the line 5px below the text */
+  left: 50%;
+  transform: translateX(-50%); /* Centers the line horizontally */
+  transition: width 0.3s;
+}
+
+/* Animate the underline on hover */
+.list li a:hover::before {
+  width: 100%;
+}
+.social-icons i
+{
+  color: white;
+  font-size: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+a
+{
+  text-decoration: none;
+}
+a:hover
+{
+  color: #4f6cff;
+}
+.social-icons i:hover
+{
+  color:  #4f6dff;
+}
+
+.bottom-line
+{
+  background-color: #5470ff;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 50px;
+}
+
+.bottom-line p
+{
+  color:white;
+  margin: 0;
+  font-size: 16px;
+  padding: 7px;
+}
