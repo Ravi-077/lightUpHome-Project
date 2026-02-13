@@ -23,7 +23,6 @@
          .li-nav
         {
             list-style: none;
-            
             display: inline-block;
         }
         li a
@@ -32,6 +31,14 @@
             color: rgb(255, 255, 255);
             margin-left: 20px;
         }
+        .li-nav a:hover
+        {
+           background-color: white;
+           color: #007bff; 
+           border-radius: 5px;
+           padding: 7px;
+        }
+
         li button
         {
             margin-left: 20px;
@@ -58,16 +65,24 @@ main
 {
 
 }
-
 .login-button {
   background-color: white;
   color: #0055ff; 
   border: 1px solid white;
   padding: 8px 15px;
   font-weight: 700;
+  margin-right: 15px;
   border-radius: 5px;
   cursor: pointer;
 }
+/* .login-button, 
+.signup-button
+{
+    background-color: white;
+    color: #007bff; 
+} */
+
+
 .hero-section
 {
     background-image:url(../images/bg-image.jpg);
